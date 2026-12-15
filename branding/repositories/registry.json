@@ -1,0 +1,302 @@
+[
+  {
+    "index": 1,
+    "slug": ".github",
+    "name": "Organization",
+    "family": "foundation",
+    "accent_light": "#8B5DAD",
+    "accent_dark": "#BD9BDD",
+    "description": "Organization profile and community standards",
+    "icon_path": "M12 27V10H28 M36 10H52V27 M52 37V54H36 M28 54H12V37 M22 32H42 M32 22V42"
+  },
+  {
+    "index": 2,
+    "slug": "science",
+    "name": "Science",
+    "family": "foundation",
+    "accent_light": "#8B5DAD",
+    "accent_dark": "#BD9BDD",
+    "description": "Scientific knowledge and research coordination",
+    "icon_path": "M10 48L32 9 54 48Z M17 37H47 M32 9V55 M12 55H52"
+  },
+  {
+    "index": 3,
+    "slug": "core",
+    "name": "Core",
+    "family": "foundation",
+    "accent_light": "#8B5DAD",
+    "accent_dark": "#BD9BDD",
+    "description": "Shared scientific infrastructure and primitives",
+    "icon_path": "M32 7L54 19V45L32 57 10 45V19Z M10 19L32 32 54 19 M32 32V57"
+  },
+  {
+    "index": 4,
+    "slug": "mathematics",
+    "name": "Mathematics",
+    "family": "formal",
+    "accent_light": "#93611A",
+    "accent_dark": "#E1BF79",
+    "description": "Structures, proofs and mathematical reasoning",
+    "icon_path": "M9 51H55 M13 55V8 M16 44Q32 8 54 17 M32 20V51"
+  },
+  {
+    "index": 5,
+    "slug": "physics",
+    "name": "Physics",
+    "family": "physical",
+    "accent_light": "#286B97",
+    "accent_dark": "#81BDE4",
+    "description": "Laws, models and physical phenomena",
+    "icon_path": "M6 32Q13 9 22 32T38 32T54 32 M7 48H57 M32 12V52"
+  },
+  {
+    "index": 6,
+    "slug": "chemistry",
+    "name": "Chemistry",
+    "family": "life",
+    "accent_light": "#46733F",
+    "accent_dark": "#B5CB87",
+    "description": "Molecules, reactions and chemical systems",
+    "icon_path": "M32 7L52 19V43L32 55 12 43V19Z M32 7V32L52 43 M12 43L32 32"
+  },
+  {
+    "index": 7,
+    "slug": "biology",
+    "name": "Biology",
+    "family": "life",
+    "accent_light": "#46733F",
+    "accent_dark": "#B5CB87",
+    "description": "Living systems and biological mechanisms",
+    "icon_path": "M13 55C55 48 9 16 51 9 M13 9C55 16 9 48 51 55 M20 16H44 M19 48H45 M22 32H42"
+  },
+  {
+    "index": 8,
+    "slug": "statistics",
+    "name": "Statistics",
+    "family": "formal",
+    "accent_light": "#93611A",
+    "accent_dark": "#E1BF79",
+    "description": "Uncertainty, inference and data analysis",
+    "icon_path": "M7 51H57 M9 51C22 51 19 14 32 14S42 51 55 51 M32 14V51 M19 40V51 M45 40V51"
+  },
+  {
+    "index": 9,
+    "slug": "computer-science",
+    "name": "Computer Science",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "Algorithms, complexity and computation",
+    "icon_path": "M22 13L8 32 22 51 M42 13L56 32 42 51 M36 10L28 54"
+  },
+  {
+    "index": 10,
+    "slug": "astronomy",
+    "name": "Astronomy",
+    "family": "physical",
+    "accent_light": "#286B97",
+    "accent_dark": "#81BDE4",
+    "description": "Celestial systems and observational science",
+    "icon_path": "M32 8V18 M32 46V56 M8 32H18 M46 32H56 M15 15L22 22 M42 42L49 49 M15 49L22 42 M42 22L49 15 M32 18Q46 32 32 46Q18 32 32 18Z"
+  },
+  {
+    "index": 11,
+    "slug": "earth-science",
+    "name": "Earth Science",
+    "family": "life",
+    "accent_light": "#46733F",
+    "accent_dark": "#B5CB87",
+    "description": "Planetary systems and geoscience",
+    "icon_path": "M32 7A25 25 0 1 0 32 57A25 25 0 1 0 32 7 M7 32H57 M13 19H51 M13 45H51 M32 7Q13 32 32 57Q51 32 32 7"
+  },
+  {
+    "index": 12,
+    "slug": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "Learning systems and intelligent computation",
+    "icon_path": "M10 14H21V25H10Z M10 40H21V51H10Z M43 14H54V25H43Z M43 40H54V51H43Z M27 27H37V37H27Z M21 20L27 29 M21 45L27 35 M37 29L43 20 M37 35L43 45"
+  },
+  {
+    "index": 13,
+    "slug": "robotics",
+    "name": "Robotics",
+    "family": "engineer",
+    "accent_light": "#A54B4A",
+    "accent_dark": "#E9A5A0",
+    "description": "Robotic systems, perception and control",
+    "icon_path": "M10 53H54 M20 53V43L33 31 25 18 40 9 M40 9L49 15 M40 9L42 22 M33 31L45 43V53 M20 43H45"
+  },
+  {
+    "index": 14,
+    "slug": "quantum",
+    "name": "Quantum",
+    "family": "quantum",
+    "accent_light": "#7043A2",
+    "accent_dark": "#C7A4EF",
+    "description": "Quantum states, information and computation",
+    "icon_path": "M32 6A26 26 0 1 0 32 58A26 26 0 1 0 32 6 M6 32Q32 19 58 32Q32 45 6 32 M32 6V58 M32 32L46 15"
+  },
+  {
+    "index": 15,
+    "slug": "engineering",
+    "name": "Engineering",
+    "family": "engineer",
+    "accent_light": "#A54B4A",
+    "accent_dark": "#E9A5A0",
+    "description": "Applied design and engineered systems",
+    "icon_path": "M10 50V14H54V50Z M10 50L54 14 M10 14L54 50 M10 32H54 M32 14V50"
+  },
+  {
+    "index": 16,
+    "slug": "energy",
+    "name": "Energy",
+    "family": "engineer",
+    "accent_light": "#A54B4A",
+    "accent_dark": "#E9A5A0",
+    "description": "Energy systems and conversion science",
+    "icon_path": "M35 6L12 35H30L29 58 52 27H34Z"
+  },
+  {
+    "index": 17,
+    "slug": "materials-science",
+    "name": "Materials Science",
+    "family": "engineer",
+    "accent_light": "#A54B4A",
+    "accent_dark": "#E9A5A0",
+    "description": "Structure and properties of materials",
+    "icon_path": "M12 12H52V52H12Z M12 32H52 M32 12V52 M12 12L32 32 52 52 M52 12L32 32 12 52"
+  },
+  {
+    "index": 18,
+    "slug": "neuroscience",
+    "name": "Neuroscience",
+    "family": "life",
+    "accent_light": "#46733F",
+    "accent_dark": "#B5CB87",
+    "description": "Neural structure, function and cognition",
+    "icon_path": "M31 32L12 12 M31 32L52 12 M31 32L11 50 M31 32L49 52 M12 12L7 25 M12 12L24 7 M52 12L58 23 M52 12L41 7 M11 50L6 39 M49 52L58 43 M26 27H36V37H26Z"
+  },
+  {
+    "index": 19,
+    "slug": "aerospace",
+    "name": "Aerospace",
+    "family": "engineer",
+    "accent_light": "#A54B4A",
+    "accent_dark": "#E9A5A0",
+    "description": "Aerospace systems and flight science",
+    "icon_path": "M32 7L52 49 32 39 12 49Z M32 7V39 M23 51L20 57 M41 51L44 57"
+  },
+  {
+    "index": 20,
+    "slug": "simulation",
+    "name": "Simulation",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "Executable models and numerical experiments",
+    "icon_path": "M8 12H56V50H8Z M12 42Q25 42 26 22T52 19 M21 12V50 M35 12V50 M8 31H56"
+  },
+  {
+    "index": 21,
+    "slug": "datasets",
+    "name": "Datasets",
+    "family": "evidence",
+    "accent_light": "#526D31",
+    "accent_dark": "#C1D39A",
+    "description": "Data collections, metadata and provenance",
+    "icon_path": "M10 13H54V51H10Z M10 25H54 M10 38H54 M24 13V51 M40 13V51"
+  },
+  {
+    "index": 22,
+    "slug": "research",
+    "name": "Research",
+    "family": "evidence",
+    "accent_light": "#526D31",
+    "accent_dark": "#C1D39A",
+    "description": "Research questions, methods and findings",
+    "icon_path": "M13 9H42L51 18V55H13Z M42 9V18H51 M21 26H43 M21 34H43 M21 42H36"
+  },
+  {
+    "index": 23,
+    "slug": "validation",
+    "name": "Validation",
+    "family": "evidence",
+    "accent_light": "#526D31",
+    "accent_dark": "#C1D39A",
+    "description": "Verification and reproducibility checks",
+    "icon_path": "M9 9H55V55H9Z M18 32L28 42 47 21"
+  },
+  {
+    "index": 24,
+    "slug": "benchmarks",
+    "name": "Benchmarks",
+    "family": "evidence",
+    "accent_light": "#526D31",
+    "accent_dark": "#C1D39A",
+    "description": "Evaluation protocols and comparisons",
+    "icon_path": "M8 54H56 M13 54V37H23V54 M27 54V24H37V54 M41 54V10H51V54 M9 16H25"
+  },
+  {
+    "index": 25,
+    "slug": "knowledge-graph",
+    "name": "Knowledge Graph",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "Connected knowledge and semantic relations",
+    "icon_path": "M12 12H20V20H12Z M44 12H52V20H44Z M28 28H36V36H28Z M12 44H20V52H12Z M44 44H52V52H44Z M20 20L28 28 M44 20L36 28 M20 44L28 36 M44 44L36 36"
+  },
+  {
+    "index": 26,
+    "slug": "agents",
+    "name": "Agents",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "AI-assisted research and learning workflows",
+    "icon_path": "M8 12H26V28H8Z M38 36H56V52H38Z M26 20H47V32 M38 44H17V32 M43 28L47 32 51 28 M13 36L17 32 21 36"
+  },
+  {
+    "index": 27,
+    "slug": "mcp",
+    "name": "MCP",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "Model Context Protocol interoperability",
+    "icon_path": "M8 22H23V42H8Z M41 22H56V42H41Z M23 27H41 M23 37H41 M15 13V22 M49 42V51"
+  },
+  {
+    "index": 28,
+    "slug": "api",
+    "name": "API",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "Programmatic access and interfaces",
+    "icon_path": "M22 12H12V52H22 M42 12H52V52H42 M22 32H42 M35 25L42 32 35 39"
+  },
+  {
+    "index": 29,
+    "slug": "web",
+    "name": "Web",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "Web access and scientific interfaces",
+    "icon_path": "M7 12H57V52H7Z M7 23H57 M13 17H17 M22 17H26 M17 34H47 M17 42H36"
+  },
+  {
+    "index": 30,
+    "slug": "visualization",
+    "name": "Visualization",
+    "family": "compute",
+    "accent_light": "#08786B",
+    "accent_dark": "#7BD3BF",
+    "description": "Visual reasoning and scientific communication",
+    "icon_path": "M8 53H56 M12 53V9 M16 42L28 27 40 34 54 12 M25 27H31 M37 34H43"
+  }
+]

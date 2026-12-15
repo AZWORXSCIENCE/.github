@@ -1,3 +1,5 @@
+![AZWORX SCIENCE — Open knowledge. Built to be verified.](../branding/organization/readme-banner.svg)
+
 # AZWORX SCIENCE
 
 **Open Knowledge. Verifiable Science. Intelligent Research.**
@@ -25,3 +27,7 @@ Independent scientific knowledge and computational research initiative for human
 ## Principles
 
 Open knowledge, reproducible evidence, safe educational computing, accessible learning and human governance. AI-assisted work requires review. See [science](https://github.com/AZWORXSCIENCE/science).
+
+## Visual identity
+
+*Mapping the Unknown.* Atlas Identity System 2.0 · [Brand assets and usage](../branding/README.md) · [Repository gallery](../branding/GALLERY.md)
