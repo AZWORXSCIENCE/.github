@@ -1,3 +1,5 @@
+![AZWORX SCIENCE — Organization repository header](branding/repositories/.github/header.svg)
+
 # AZWORX Science — .github
 
 Profil dan identitas organisasi
@@ -18,3 +20,7 @@ Publish reviewed profile and shared guidelines. Review the shared standard befor
 See [CONTRIBUTING.md](CONTRIBUTING.md). License decisions are proposed and pending approval; no permission to reuse is implied by this notice. Third-party rights remain applicable.
 
 [Organization profile](profile/README.md)
+
+## Atlas Identity System 2.0
+
+[Brand assets](branding/README.md) · [Repository gallery](branding/GALLERY.md) · [Design tokens](branding/design-tokens/design-tokens.json) · [Usage and acceptance](branding/IMPLEMENTATION.md)

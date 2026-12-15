@@ -11,3 +11,7 @@ Owner-approved visual direction for AZWORX SCIENCE. Source: user-supplied AZWORX
 - No claim of scientific validation, accreditation, trademark registration or new license grant. Keep branding outside code/content licenses; owner rights policy and trademark review pending.
 
 This staged subset contains 30 headers, icons and social-preview SVGs plus organization vectors and JSON/CSS tokens. Original full ZIP remains the source of truth for raster, motion, PDF guidelines and native upload exports. Compare Git blob IDs with the source archive before publishing.
+
+## Usage documents
+
+[Usage and acceptance](IMPLEMENTATION.md) · [Brand copy](guidelines/brand-copy.md) · [Font license notes](guidelines/font-licenses.md)
