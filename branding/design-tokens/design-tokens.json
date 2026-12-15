@@ -1,0 +1,679 @@
+{
+  "brand": {
+    "name": "AZWORX SCIENCE",
+    "founder": "Muhammad Fahrul Azwar",
+    "tagline": "Open Knowledge. Verifiable Science. Intelligent Research.",
+    "campaign": "Mapping the Unknown.",
+    "version": "2.0"
+  },
+  "colors": {
+    "forest": {
+      "hex": "#233B37",
+      "rgb": [
+        35,
+        59,
+        55
+      ],
+      "cmyk_approx": [
+        40.7,
+        0.0,
+        6.8,
+        76.9
+      ]
+    },
+    "ivory": {
+      "hex": "#F2F4EC",
+      "rgb": [
+        242,
+        244,
+        236
+      ],
+      "cmyk_approx": [
+        0.8,
+        0.0,
+        3.3,
+        4.3
+      ]
+    },
+    "violet": {
+      "hex": "#8B5DAD",
+      "rgb": [
+        139,
+        93,
+        173
+      ],
+      "cmyk_approx": [
+        19.7,
+        46.2,
+        0.0,
+        32.2
+      ]
+    },
+    "luminous-violet": {
+      "hex": "#BD9BDD",
+      "rgb": [
+        189,
+        155,
+        221
+      ],
+      "cmyk_approx": [
+        14.5,
+        29.9,
+        0.0,
+        13.3
+      ]
+    },
+    "ink": {
+      "hex": "#182B29",
+      "rgb": [
+        24,
+        43,
+        41
+      ],
+      "cmyk_approx": [
+        44.2,
+        0.0,
+        4.7,
+        83.1
+      ]
+    },
+    "muted": {
+      "hex": "#536962",
+      "rgb": [
+        83,
+        105,
+        98
+      ],
+      "cmyk_approx": [
+        21.0,
+        0.0,
+        6.7,
+        58.8
+      ]
+    },
+    "dark-muted": {
+      "hex": "#C7D4CB",
+      "rgb": [
+        199,
+        212,
+        203
+      ],
+      "cmyk_approx": [
+        6.1,
+        0.0,
+        4.2,
+        16.9
+      ]
+    },
+    "line": {
+      "hex": "#C9D4CB",
+      "rgb": [
+        201,
+        212,
+        203
+      ],
+      "cmyk_approx": [
+        5.2,
+        0.0,
+        4.2,
+        16.9
+      ]
+    },
+    "dark-line": {
+      "hex": "#45615A",
+      "rgb": [
+        69,
+        97,
+        90
+      ],
+      "cmyk_approx": [
+        28.9,
+        0.0,
+        7.2,
+        62.0
+      ]
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cmyk_approx": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "black": {
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "cmyk_approx": [
+        0,
+        0,
+        0,
+        100
+      ]
+    },
+    "foundation-light": {
+      "hex": "#8B5DAD",
+      "rgb": [
+        139,
+        93,
+        173
+      ],
+      "cmyk_approx": [
+        19.7,
+        46.2,
+        0.0,
+        32.2
+      ]
+    },
+    "foundation-dark": {
+      "hex": "#BD9BDD",
+      "rgb": [
+        189,
+        155,
+        221
+      ],
+      "cmyk_approx": [
+        14.5,
+        29.9,
+        0.0,
+        13.3
+      ]
+    },
+    "formal-light": {
+      "hex": "#93611A",
+      "rgb": [
+        147,
+        97,
+        26
+      ],
+      "cmyk_approx": [
+        0.0,
+        34.0,
+        82.3,
+        42.4
+      ]
+    },
+    "formal-dark": {
+      "hex": "#E1BF79",
+      "rgb": [
+        225,
+        191,
+        121
+      ],
+      "cmyk_approx": [
+        0.0,
+        15.1,
+        46.2,
+        11.8
+      ]
+    },
+    "physical-light": {
+      "hex": "#286B97",
+      "rgb": [
+        40,
+        107,
+        151
+      ],
+      "cmyk_approx": [
+        73.5,
+        29.1,
+        0.0,
+        40.8
+      ]
+    },
+    "physical-dark": {
+      "hex": "#81BDE4",
+      "rgb": [
+        129,
+        189,
+        228
+      ],
+      "cmyk_approx": [
+        43.4,
+        17.1,
+        0.0,
+        10.6
+      ]
+    },
+    "life-light": {
+      "hex": "#46733F",
+      "rgb": [
+        70,
+        115,
+        63
+      ],
+      "cmyk_approx": [
+        39.1,
+        0.0,
+        45.2,
+        54.9
+      ]
+    },
+    "life-dark": {
+      "hex": "#B5CB87",
+      "rgb": [
+        181,
+        203,
+        135
+      ],
+      "cmyk_approx": [
+        10.8,
+        0.0,
+        33.5,
+        20.4
+      ]
+    },
+    "compute-light": {
+      "hex": "#08786B",
+      "rgb": [
+        8,
+        120,
+        107
+      ],
+      "cmyk_approx": [
+        93.3,
+        0.0,
+        10.8,
+        52.9
+      ]
+    },
+    "compute-dark": {
+      "hex": "#7BD3BF",
+      "rgb": [
+        123,
+        211,
+        191
+      ],
+      "cmyk_approx": [
+        41.7,
+        0.0,
+        9.5,
+        17.3
+      ]
+    },
+    "quantum-light": {
+      "hex": "#7043A2",
+      "rgb": [
+        112,
+        67,
+        162
+      ],
+      "cmyk_approx": [
+        30.9,
+        58.6,
+        0.0,
+        36.5
+      ]
+    },
+    "quantum-dark": {
+      "hex": "#C7A4EF",
+      "rgb": [
+        199,
+        164,
+        239
+      ],
+      "cmyk_approx": [
+        16.7,
+        31.4,
+        0.0,
+        6.3
+      ]
+    },
+    "engineer-light": {
+      "hex": "#A54B4A",
+      "rgb": [
+        165,
+        75,
+        74
+      ],
+      "cmyk_approx": [
+        0.0,
+        54.5,
+        55.2,
+        35.3
+      ]
+    },
+    "engineer-dark": {
+      "hex": "#E9A5A0",
+      "rgb": [
+        233,
+        165,
+        160
+      ],
+      "cmyk_approx": [
+        0.0,
+        29.2,
+        31.3,
+        8.6
+      ]
+    },
+    "evidence-light": {
+      "hex": "#526D31",
+      "rgb": [
+        82,
+        109,
+        49
+      ],
+      "cmyk_approx": [
+        24.8,
+        0.0,
+        55.0,
+        57.3
+      ]
+    },
+    "evidence-dark": {
+      "hex": "#C1D39A",
+      "rgb": [
+        193,
+        211,
+        154
+      ],
+      "cmyk_approx": [
+        8.5,
+        0.0,
+        27.0,
+        17.3
+      ]
+    },
+    "violet-text": {
+      "hex": "#80539F",
+      "rgb": [
+        128,
+        83,
+        159
+      ],
+      "cmyk_approx": [
+        19.5,
+        47.8,
+        0,
+        37.6
+      ]
+    }
+  },
+  "typography": {
+    "primary": "Inter",
+    "secondary": "Noto Serif",
+    "math": "STIX Math / STIXGeneral",
+    "scale_px": [
+      12,
+      14,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      64,
+      80
+    ],
+    "weights": [
+      400,
+      500,
+      600,
+      700
+    ],
+    "line_height": {
+      "display": 1.12,
+      "body": 1.5
+    }
+  },
+  "spacing": {
+    "base": 4,
+    "scale_px": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      40,
+      48,
+      64,
+      80,
+      96
+    ]
+  },
+  "grid": {
+    "desktop_columns": 12,
+    "tablet_columns": 8,
+    "mobile_columns": 4,
+    "desktop_gutter": 24,
+    "mobile_gutter": 16
+  },
+  "logo": {
+    "viewbox": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "stroke": 5.4,
+    "dot": [
+      60,
+      60,
+      4
+    ],
+    "clear_space": 12,
+    "minimum_symbol_px": 32,
+    "minimum_horizontal_px": 160
+  },
+  "category_families": {
+    "foundation": {
+      "name": "Institutional Violet",
+      "light": "#8B5DAD",
+      "dark": "#BD9BDD"
+    },
+    "formal": {
+      "name": "Proof Amber",
+      "light": "#93611A",
+      "dark": "#E1BF79"
+    },
+    "physical": {
+      "name": "Field Blue",
+      "light": "#286B97",
+      "dark": "#81BDE4"
+    },
+    "life": {
+      "name": "Living Green",
+      "light": "#46733F",
+      "dark": "#B5CB87"
+    },
+    "compute": {
+      "name": "Compute Teal",
+      "light": "#08786B",
+      "dark": "#7BD3BF"
+    },
+    "quantum": {
+      "name": "Quantum Violet",
+      "light": "#7043A2",
+      "dark": "#C7A4EF"
+    },
+    "engineer": {
+      "name": "Engineering Copper",
+      "light": "#A54B4A",
+      "dark": "#E9A5A0"
+    },
+    "evidence": {
+      "name": "Evidence Olive",
+      "light": "#526D31",
+      "dark": "#C1D39A"
+    }
+  },
+  "contrast": [
+    {
+      "foreground": "#233B37",
+      "background": "#F2F4EC",
+      "ratio": 10.8,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#536962",
+      "background": "#F2F4EC",
+      "ratio": 5.31,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#F2F4EC",
+      "background": "#233B37",
+      "ratio": 10.8,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#C7D4CB",
+      "background": "#233B37",
+      "ratio": 7.82,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#8B5DAD",
+      "background": "#F2F4EC",
+      "ratio": 4.44,
+      "normal_AA": false,
+      "large_AA": true
+    },
+    {
+      "foreground": "#BD9BDD",
+      "background": "#233B37",
+      "ratio": 5.08,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#8B5DAD",
+      "background": "#F2F4EC",
+      "ratio": 4.44,
+      "normal_AA": false,
+      "large_AA": true
+    },
+    {
+      "foreground": "#93611A",
+      "background": "#F2F4EC",
+      "ratio": 4.77,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#286B97",
+      "background": "#F2F4EC",
+      "ratio": 5.2,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#46733F",
+      "background": "#F2F4EC",
+      "ratio": 5.0,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#08786B",
+      "background": "#F2F4EC",
+      "ratio": 4.84,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#7043A2",
+      "background": "#F2F4EC",
+      "ratio": 6.28,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#A54B4A",
+      "background": "#F2F4EC",
+      "ratio": 5.11,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#526D31",
+      "background": "#F2F4EC",
+      "ratio": 5.27,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#BD9BDD",
+      "background": "#233B37",
+      "ratio": 5.08,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#E1BF79",
+      "background": "#233B37",
+      "ratio": 6.81,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#81BDE4",
+      "background": "#233B37",
+      "ratio": 5.9,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#B5CB87",
+      "background": "#233B37",
+      "ratio": 6.77,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#7BD3BF",
+      "background": "#233B37",
+      "ratio": 6.8,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#C7A4EF",
+      "background": "#233B37",
+      "ratio": 5.7,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#E9A5A0",
+      "background": "#233B37",
+      "ratio": 5.91,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#C1D39A",
+      "background": "#233B37",
+      "ratio": 7.45,
+      "normal_AA": true,
+      "large_AA": true
+    },
+    {
+      "foreground": "#80539F",
+      "background": "#F2F4EC",
+      "ratio": 5.18,
+      "normal_AA": true,
+      "large_AA": true
+    }
+  ],
+  "accessibility": {
+    "violet_text": "#80539F",
+    "note": "Use dark violet for small text on ivory; original violet for mark or graphic."
+  }
+}
