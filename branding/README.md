@@ -6,7 +6,7 @@ Owner-approved visual direction for AZWORX SCIENCE. Source: user-supplied AZWORX
 - Official tagline: Open Knowledge. Verifiable Science. Intelligent Research.
 - Campaign line (secondary): Mapping the Unknown.
 - Typography: Inter; Noto Serif; STIX Math / STIX General. Font binaries not included; obtain from upstream and observe licenses.
-- Use original source raster exports for native GitHub avatar/social preview settings. SVG sources here are for README and reuse; native settings not changed by this PR.
+- Native GitHub organization avatar was already in place; 30 matching original social-preview PNGs were uploaded and confirmed in settings during the 2026-12-16 admin audit. SVG sources here remain for README use under the reserved branding policy.
 - Treat glyphs as category metadata, never as separate organization logos. Preserve clear space, minimum sizes, text alternative and accessible foreground/background combinations.
 - No claim of scientific validation, accreditation, trademark registration or new license grant. Keep branding outside code/content licenses; branding is reserved under the [approved policy](https://github.com/AZWORXSCIENCE/science/blob/main/LICENSING.md); trademark registration and individual asset ownership are not certified.
 
