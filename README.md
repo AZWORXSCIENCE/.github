@@ -8,7 +8,7 @@ Organization profile, shared policies and PR templates.
 
 **Open Knowledge. Verifiable Science. Intelligent Research.**
 
-Status: **foundation**. V2 governance is approved. Scientific content and software releases require separate review.
+Status: **foundation-proposed**. V2 governance awaits founder approval. Scientific content and software releases require separate review.
 
 ## Scope
 Organization profile, shared policies and PR templates. Follow the canonical [science repository](https://github.com/AZWORXSCIENCE/science) and [AGENTS.md](AGENTS.md).
