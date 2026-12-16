@@ -8,7 +8,7 @@ Owner-approved visual direction for AZWORX SCIENCE. Source: user-supplied AZWORX
 - Typography: Inter; Noto Serif; STIX Math / STIX General. Font binaries not included; obtain from upstream and observe licenses.
 - Use original source raster exports for native GitHub avatar/social preview settings. SVG sources here are for README and reuse; native settings not changed by this PR.
 - Treat glyphs as category metadata, never as separate organization logos. Preserve clear space, minimum sizes, text alternative and accessible foreground/background combinations.
-- No claim of scientific validation, accreditation, trademark registration or new license grant. Keep branding outside code/content licenses; owner rights policy and trademark review pending.
+- No claim of scientific validation, accreditation, trademark registration or new license grant. Keep branding outside code/content licenses; branding is reserved under the [approved policy](https://github.com/AZWORXSCIENCE/science/blob/main/LICENSING.md); trademark registration and individual asset ownership are not certified.
 
 This staged subset contains 30 headers, icons and social-preview SVGs plus organization vectors and JSON/CSS tokens. Original full ZIP remains the source of truth for raster, motion, PDF guidelines and native upload exports. Compare Git blob IDs with the source archive before publishing.
 

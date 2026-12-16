@@ -4,7 +4,7 @@
 
 **Open Knowledge. Verifiable Science. Intelligent Research.**
 
-Independent scientific knowledge and computational research initiative for humans and AI, founded by Muhammad Fahrul Azwar. Foundation stage: planned resources are not validated or released.
+Independent scientific knowledge and computational research initiative for humans and AI, founded by Muhammad Fahrul Azwar. Foundation stage: five foundation and 25 reserved repositories under Governance V2.1; planned resources are not validated or released. Mission 05 remains on hold.
 
 ## Repository directory
 
@@ -26,7 +26,7 @@ Independent scientific knowledge and computational research initiative for human
 
 ## Principles
 
-Open knowledge, reproducible evidence, safe educational computing, accessible learning and human governance. AI-assisted work requires review. See [science](https://github.com/AZWORXSCIENCE/science).
+Open knowledge, reproducible evidence, safe educational computing, accessible learning and human governance. AI-assisted work requires review. See [Governance V2.1](https://github.com/AZWORXSCIENCE/science/blob/main/decisions/0002-governance-v2.1.md) and [multi-license policy](https://github.com/AZWORXSCIENCE/science/blob/main/LICENSING.md).
 
 ## Visual identity
 
