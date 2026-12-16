@@ -8,13 +8,13 @@ Organization profile, shared policies and PR templates.
 
 **Open Knowledge. Verifiable Science. Intelligent Research.**
 
-Status: **foundation-proposed**. This repository's proposed foundation is documentation, not a claim of released software or validated scientific content.
+Status: **foundation**. V2 governance is approved. Scientific content and software releases require separate review.
 
 ## Scope
 Organization profile, shared policies and PR templates. Follow the canonical [science repository](https://github.com/AZWORXSCIENCE/science) and [AGENTS.md](AGENTS.md).
 
 ## Next gate
-Publish reviewed profile and shared guidelines. Review the shared standard before implementation.
+Maintain the [organization profile](profile/README.md) and review shared guideline changes against the central standard.
 
 ## Contributions and licensing
 See [CONTRIBUTING.md](CONTRIBUTING.md). License decisions are proposed and pending approval; no permission to reuse is implied by this notice. Third-party rights remain applicable.
